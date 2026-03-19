@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Заявка</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>Форма заявки</h1>
+    <form id="request-form">
+        <div class="form-group">
+            <label for="full_name">ФИО *</label>
+            <input type="text" id="full_name" name="full_name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone">
+        </div>
+        <div class="form-group">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" name="comment" rows="4"></textarea>
+        </div>
+        <div class="form-group captcha-block">
+            <label>Капча *</label>
+            <div class="captcha-row">
+                <span id="captcha-question"></span>
+                <button type="button" id="captcha-refresh" title="Обновить капчу">↻</button>
+            </div>
+            <input type="text" id="captcha-answer" placeholder="Введите ответ" required>
+        </div>
+        <button type="submit">Отправить заявку</button>
+        <div id="form-message" class="message"></div>
+    </form>
+</div>
+
+<script src="/static/main.js"></script>
+</body>
+</html>
+
